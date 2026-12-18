@@ -35,6 +35,6 @@ macOS 14 이상 · Apple Silicon 및 Intel 지원
 인터넷 계정 가입은 필요 없어요.
 
 ## 내려받기
-[릴리스](https://github.com/M0000000N/ai-buddy/releases)에 있는 0.9.1은 잠자기 방지만 있던 이전 버전(LidStay)이에요. AI Buddy 배포본은 준비 중이에요.
+[릴리스](https://github.com/M0000000N/AIBuddy/releases)에 있는 0.9.1은 잠자기 방지만 있던 이전 버전(LidStay)이에요. AI Buddy 배포본은 준비 중이에요.
 
-[문제 제보](https://github.com/M0000000N/ai-buddy/issues)
+[문제 제보](https://github.com/M0000000N/AIBuddy/issues)
